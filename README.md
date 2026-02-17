@@ -7,5 +7,5 @@ I really like listening to music, so there is a lot of different genres.
 - Metal
 - Pop
 - Soft Rock
-- Hair Metal
+- Hair Metal\
 If you can say "yes" to the question of "would my dad like this music?" The answer is likely the same for myself.
